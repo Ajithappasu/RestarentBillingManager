@@ -3,61 +3,8 @@
     <h1> Menu  </h1>
     <input type="text" id ="myId" placeholder="Search...."  >
     <button  onclick="change()">  submit </button>
-    <div id ="myList">
-         </div>
+    <div id ="myList"> </div>
          <div id="button"></div>
-        <script>
-          var items =["ajith", "helllo","namess"]
-          const buttons_CONTAINR= document.getElementById("button");
-          const list = document.getElementById("myList");
-         
-          items.forEach(item =>{
-            const button = document.createElement('button');
-            button.textContent= `Show: ${item}`;
-            button.onclick =() =>{
-               list.textContent = `Selected: ${item}`;
-            }
-            buttons_CONTAINR=`Selected: ${item}`;
-          }
-
-          );
-     var target = null;
-     var button = document.getElementsByClassName("edit");
-    for(let j =0; j<button.length; j++){
-      button[j].addEventListener('click',()=>{
-        reset(j)
-      })
-    }
-    
-function myFunction(){
-     var x,filter, li, ui, i , a;
-     x=document.getElementById("myId");
-     filter=x.value.toUpperCase();
-     ui = document.getElementById("myList");
-     li = ui.getElementsByTagName("li");
-     for(i =0; i<li.length; i++){
-       a = li[i].getElementsByTagName("a")[0];
-         if(a.innerHTML.toUpperCase().indexOf(filter)>-1){
-          li[i].style.display="";
-        }else{
-          li[i].style.display="none";
-       }
-     }
-    }
-    function reset(j){
-    var y = document.getElementById("myList");
-     var x = y.getElementsByTagName("li");
-     document.getElementById('myId').value=   x[j].childNodes[0].innerHTML;
-     target = j;
-    }
-    function change(){
-        var y = document.getElementById("myList");
-     var x = y.getElementsByTagName("li");
-    [target].childNodes[0].innerHTML =  document.getElementById('myId').value;
-       document.getElementById("myId").value ="";
-
-    }
-
-        </script>
+        <script src = "Source.js"> </script>
    
 </html>
