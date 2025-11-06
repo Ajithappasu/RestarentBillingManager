@@ -1,10 +1,33 @@
 <!DOCTYPE html>
-<html>
-    <h1> Menu  </h1>
-    <input type="text" id ="myId" placeholder="Search...."  >
-    <button  onclick="change()">  submit </button>
-    <div id ="myList"> </div>
-         <div id="button"></div>
-        <script src = "Source.js"> </script>
-   
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Table Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Restaurant Table Manager</h1>
+
+  <div class="layout">
+    
+    <div id="tables-container" class="tables"></div>
+
+ 
+    <div id="menu-list" class="menu"></div>
+  </div>
+
+ 
+  <div id="order-popup" class="popup hidden">
+    <div class="popup-content">
+      <span id="close-popup" class="close-btn">✖</span>
+      <h2 id="table-title"></h2>
+      <div id="order-list"></div>
+      <h3>Total: ₹<span id="total-amount">0</span></h3>
+      <button id="generate-bill">Generate Bill</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
